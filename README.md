@@ -1,20 +1,20 @@
 # Fenil Sonani
 
-Former CTO at [@archimedes-it](https://github.com/archimedes-it) · Based in New York
+SDE & AI Engineer based in New York
 
-I build things at the systems level and occasionally venture up the stack. Most of my work lives at the intersection of low-level programming, AI, and tools that scratch my own itch.
+I build tools I actually want to use — mostly in Go, Python, and Swift.
 
-## What I've been working on
+## Recent work
 
-**[OS System Components](https://github.com/fenilsonani/os-system)** — Custom memory managers in C. Started because I wanted to understand how allocators actually work, ended up building one that significantly outperforms malloc in specific workloads.
+**[email-server](https://github.com/fenilsonani/email-server)** — Self-hosted email server with IMAP, SMTP, and CalDAV/CardDAV. Written in Go.
 
-**[Neural Network from Scratch](https://github.com/fenilsonani/neural-network-from-scratch)** — A neural network built with nothing but NumPy. No frameworks, no abstractions, just matrix math. Good for learning, terrible for production.
+**[cleanup-cache](https://github.com/fenilsonani/cleanup-cache)** — CLI tool to clean up Mac and Linux systems. Also in Go.
 
-**[Custom Git in Go](https://github.com/fenilsonani/vcs)** — A version control system written from the ground up. The kind of project you start to learn how something works and finish because you're too stubborn to stop.
+**[menu-browser](https://github.com/fenilsonani/menu-browser)** — macOS app for switching your default browser.
 
-## Tech
+**[neural-forge](https://github.com/fenilsonani/neural-forge)** — Neural network framework built from scratch in NumPy.
 
-C, Go, Python, TypeScript, React, Docker, NumPy — whatever fits the problem.
+**[envstore](https://github.com/fenilsonani/envstore)** — Encrypt, version, and manage .env files.
 
 ## Get in touch
 
